@@ -28,5 +28,5 @@ s('Musteloidea incertae sedis','Bathygale Mustelictis Paragale')
 s('Viverravidae','Viverravus Viverravidae')
 s('Carnivoraformes (stem)','Quercygale Uintacyon Vulpavus')
 s('Hyaenodonta (hors Carnivora)','Cynohyaenodon Hyaenodon Hyainailouros Hyainailouroidea Limnocyoninae Pterodon')
-s('Oxyaenidae (hors Carnivora)','Patriofelis')
+s('Oxyaenidae (hors Carnivora)','Patriofelis Machaeroides Diegoaelurus')
 ORDER=['Felidae','Barbourofelidae','Nimravidae','Hyaenidae','Percrocutidae','Herpestidae','Eupleridae','Viverridae','Stenoplesictidae','Feliformia incertae sedis','Canidae','Amphicyonidae','Ursidae','Amphicynodontidae','Arctoidea incertae sedis','Pinnipedimorpha (stem)','Desmatophocidae','Otariidae','Phocidae','Ailuridae','Mephitidae','Procyonidae','Mustelidae','Musteloidea incertae sedis','Viverravidae','Carnivoraformes (stem)','Hyaenodonta (hors Carnivora)','Oxyaenidae (hors Carnivora)']

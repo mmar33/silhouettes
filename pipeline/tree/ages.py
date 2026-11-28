@@ -38,4 +38,4 @@ AGE={
 'Siamogale bounosa':13,'Siamogale melilutra':6.2,'Vishnuonyx maemohensis':13,'Zodiolestes daimonelixensis':22,'Zodiolestes sp.':22,
 'Bathygale lemanensis':22,'Mustelictis piveteaui':30,'Paragale huerzeleri':23,'Viverravidae Unident':55,'Viverravus acutus':52,
 'Quercygale angustidens':37,'Uintacyon sp.':50,'Vulpavus ovatus':48,'Cynohyaenodon cayluxi':40,'Hyaenodon horridus':33,'Hyainailouroidea Unident':25,
-'Hyainailouros sulzeri':17,'Limnocyoninae Unident':45,'Pterodon dasyuroides':35,'Patriofelis ferox':45}
+'Hyainailouros sulzeri':17,'Limnocyoninae Unident':45,'Pterodon dasyuroides':35,'Patriofelis ferox':45,'Machaeroides eothen':47.5,'Diegoaelurus vanvalkenburghae':42.5}

@@ -191,7 +191,9 @@ j=graft(j,group([G('Carnivoraformes (stem)','Vulpavus ovatus'),G('Carnivoraforme
 j=graft(j,G('Viverravidae','Viverravus acutus','Viverravidae Unident'),1.5)
 HY='Hyaenodonta (hors Carnivora)'
 hyg=group([G(HY,'Hyaenodon horridus'),G(HY,'Pterodon dasyuroides','Hyainailouros sulzeri','Hyainailouroidea Unident'),G(HY,'Cynohyaenodon cayluxi'),G(HY,'Limnocyoninae Unident')],pad=1.0)
-ox=G('Oxyaenidae (hors Carnivora)','Patriofelis ferox')
+OX='Oxyaenidae (hors Carnivora)'
+# Machaeroidinae (Zack et al. 2022, PeerJ 10:e13032) : sous-famille des Oxyaenidae
+ox=group([G(OX,'Patriofelis ferox'),G(OX,'Machaeroides eothen','Diegoaelurus vanvalkenburghae')],pad=1.5)
 out=N(None,max(hyg.age,ox.age)+2,[hyg,ox])
 newroot=N(None,max(j.age,out.age)+4,[out,j])
 root=newroot
