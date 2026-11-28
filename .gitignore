@@ -1,0 +1,7 @@
+__pycache__/
+pipeline/tree/artnames.json
+pipeline/tree/arts.json
+pipeline/tree/bboxes.json
+pipeline/tree/carnivora_arbre.html
+pipeline/tree/tree.json
+pipeline/tree/allart.html
