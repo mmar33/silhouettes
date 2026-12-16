@@ -116,7 +116,7 @@ sabre=group([mach,smil,meta])
 fel=mrca('Panthera leo','Felis silvestris')
 j=graft(fel,sabre);j=graft(j,G(F,'Pseudaelurus validus'));j=graft(j,G(F,'Proailurus lemanensis'))
 B='Barbourofelidae'
-graft(j,group([G(B,'Barbourofelis fricki','Barbourofelis lovei','Barbourofelis morrisi','Barbourofelis whitfordi'),G(B,'Albanosmilus jourdani'),G(B,'Sansanosmilus palmidens'),G(B,'Prosansanosmilus peregrinus')]))
+graft(j,group([G(B,'Barbourofelis fricki','Barbourofelis loveorum','Barbourofelis morrisi','Barbourofelis whitfordi'),G(B,'Albanosmilus jourdani'),G(B,'Sansanosmilus palmidens'),G(B,'Prosansanosmilus peregrinus')]))
 H='Hyaenidae'
 sister('Crocuta crocuta','Crocuta crocuta spelaea',0.4)
 graft(mrca('Crocuta crocuta','Crocuta crocuta spelaea'),group([G(H,'Pachycrocuta brevirostris'),G(H,'Pliocrocuta perrieri'),G(H,'Adcrocuta eximia')]))

@@ -1,12 +1,12 @@
 {
-  "phylopic_svg_mtime": 1795862328775,
+  "phylopic_svg_mtime": 1797456544516,
   "domestic_svg_mtime": 1793011633859,
-  "derniere_maj": "2026-11-28",
+  "derniere_maj": "2026-12-16",
   "note": "mtimeMs = client_modified Dropbox (ms) ; hash = content_hash Dropbox (blocs de 4 Mo). Hash Phylopic.svg corrige le 15/12/2026 (celui du 28/11 etait un sha256 simple, pas un content_hash)",
   "en_suspens": [
     "path421 : seconde silhouette de martre au-dessus d'un doublon de l'etiquette Martes transistoria, espece a confirmer par Margot"
   ],
-  "phylopic_svg_hash": "3dd98c4a8ed97a4ac6c0114be8e9917f87324f9f48c40d7dc7a60a30520d0e20",
+  "phylopic_svg_hash": "41e64e00272afc07c8f7e92b6084a7a8042395ad6b593a28f2cc766d259f626c",
   "domestic_svg_hash": "04575ea4ad19d9e7c2a3975075ecd8a4fc8ae3abf151e7e3047ef82c08892085",
   "ajouts": [
     {
@@ -16,6 +16,14 @@
         "Diegoaelurus vanvalkenburghae"
       ],
       "famille": "Oxyaenidae (Machaeroidinae)"
+    },
+    {
+      "date": "2026-12-16",
+      "noms": [
+        "Barbourofelis loveorum"
+      ],
+      "famille": "Barbourofelidae",
+      "note": "remplace dans l'arbre l'ancien nom invalide « Barbourofelis lovei » (fichier Barbourofelis_lovei.svg garde en ligne)"
     }
   ]
 }

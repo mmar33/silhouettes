@@ -8,7 +8,7 @@ AGE={
 'Panthera zdanskyi':2.2,'Paramachaerodus maximiliani':8,'Paramachaerodus orientalis':8,'Proailurus lemanensis':25,'Pseudaelurus validus':15,'Puma pardoides':2.5,
 'Smilodon californicus':0.05,'Smilodon fatalis':0.1,'Smilodon populator':0.1,'Smilodon sp.':1,'Xenosmilus hodsonae':1.5,'Xenosmilus sp.':1.5,
 'Yoshi garevskii':6.5,'Yoshi minor':8,
-'Albanosmilus jourdani':11,'Barbourofelis fricki':6.5,'Barbourofelis lovei':9,'Barbourofelis morrisi':10.5,'Barbourofelis whitfordi':10,
+'Albanosmilus jourdani':11,'Barbourofelis fricki':6.5,'Barbourofelis loveorum':9,'Barbourofelis morrisi':10.5,'Barbourofelis whitfordi':10,
 'Prosansanosmilus peregrinus':15,'Sansanosmilus palmidens':12,
 'Dinictis felina':33,'Dinictis squalidens':32,'Eofelis sp.':34,'Eusmilus bidentatus':31,'Eusmilus sicarius':32.5,'Eusmilus sp.':32,
 'Hoplophoneus dakotensis':32,'Hoplophoneus occidentalis':32.5,'Hoplophoneus primaevus':33,'Hoplophoneus sp.':32,'Nanosmilus kurteni':32.5,
