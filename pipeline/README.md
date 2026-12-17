@@ -28,3 +28,6 @@ Ce dossier sert à mettre à jour automatiquement la page `scar.html` (arbre cir
 - Couleurs : une couleur par famille, dégradé OKLCH dans l'ordre des familles autour du cercle (fonction `fcol` dans `tree/render.py`).
 - Silhouettes : même boîte pour toutes (84 × 54), 5 rangées, réduction automatique en cas de chevauchement.
 - Page en anglais (`site/translate_en.py`), domestiques en vignettes paginées (84 par page).
+
+## Liste « à dessiner »
+`a_dessiner.json` : les 100 espèces que Margot prévoit de dessiner (liste du 17/12/2026, 96 + 4 « à vérifier »). Quand une silhouette nouvelle porte un de ces noms (ou un synonyme signalé en remarque), la marquer `"dessinee": "AAAA-MM-JJ"` et dire dans le mail combien il en reste.

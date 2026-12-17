@@ -1,0 +1,805 @@
+{
+ "source": "Silhouettes_a_dessiner_2026-12-17.xlsx (Margot, 17/12/2026)",
+ "especes": [
+  {
+   "nom": "Simocyon batalleri",
+   "fossile": true,
+   "famille": "Ailuridae",
+   "genre_deja": "S. primigenius",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Amphicyon intermedius",
+   "fossile": true,
+   "famille": "Amphicyonidae",
+   "genre_deja": "5 espèces, dont A. major",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Ischyrocyon gidleyi",
+   "fossile": true,
+   "famille": "Amphicyonidae",
+   "genre_deja": "aucune",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Paradaphoenus cuspigerus",
+   "fossile": true,
+   "famille": "Amphicyonidae",
+   "genre_deja": "aucune",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Ysengrinia americana",
+   "fossile": true,
+   "famille": "Amphicyonidae",
+   "genre_deja": "aucune",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Aelurodon taxoides",
+   "fossile": true,
+   "famille": "Canidae",
+   "genre_deja": "A. ferox, A. stirtoni",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Borophagus dudleyi",
+   "fossile": true,
+   "famille": "Canidae",
+   "genre_deja": "B. diversidens, B. orc, B. secundus",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Borophagus littoralis",
+   "fossile": true,
+   "famille": "Canidae",
+   "genre_deja": "B. diversidens, B. orc, B. secundus",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Borophagus parvus",
+   "fossile": true,
+   "famille": "Canidae",
+   "genre_deja": "B. diversidens, B. orc, B. secundus",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Canis armbrusteri",
+   "fossile": true,
+   "famille": "Canidae",
+   "genre_deja": "C. etruscus, C. adoxus et les actuels",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Canis arnensis",
+   "fossile": true,
+   "famille": "Canidae",
+   "genre_deja": "C. etruscus, C. adoxus et les actuels",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Canis edwardii",
+   "fossile": true,
+   "famille": "Canidae",
+   "genre_deja": "C. etruscus, C. adoxus et les actuels",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Canis ferox",
+   "fossile": true,
+   "famille": "Canidae",
+   "genre_deja": "C. etruscus, C. adoxus et les actuels",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Canis lepophagus",
+   "fossile": true,
+   "famille": "Canidae",
+   "genre_deja": "C. etruscus, C. adoxus et les actuels",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Carpocyon compressus",
+   "fossile": true,
+   "famille": "Canidae",
+   "genre_deja": "C. webbi",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Desmocyon matthewi",
+   "fossile": true,
+   "famille": "Canidae",
+   "genre_deja": "aucune",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Desmocyon thomsoni",
+   "fossile": true,
+   "famille": "Canidae",
+   "genre_deja": "aucune",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Enhydrocyon basilatus",
+   "fossile": true,
+   "famille": "Canidae",
+   "genre_deja": "E. stenocephalus",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Enhydrocyon crassidens",
+   "fossile": true,
+   "famille": "Canidae",
+   "genre_deja": "E. stenocephalus",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Enhydrocyon pahinsintewakpa",
+   "fossile": true,
+   "famille": "Canidae",
+   "genre_deja": "E. stenocephalus",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Epicyon haydeni",
+   "fossile": true,
+   "famille": "Canidae",
+   "genre_deja": "E. saevus",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Eucyon davisi",
+   "fossile": true,
+   "famille": "Canidae",
+   "genre_deja": "E. adoxus",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Eucyon zhoui",
+   "fossile": true,
+   "famille": "Canidae",
+   "genre_deja": "E. adoxus",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Hesperocyon coloradensis",
+   "fossile": true,
+   "famille": "Canidae",
+   "genre_deja": "H. gregarius",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Leptocyon vafer",
+   "fossile": true,
+   "famille": "Canidae",
+   "genre_deja": "L. mollis",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Mesocyon temnodon",
+   "fossile": true,
+   "famille": "Canidae",
+   "genre_deja": "M. brachyops, M. coryphaeus",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Nyctereutes sinensis",
+   "fossile": true,
+   "famille": "Canidae",
+   "genre_deja": "N. donnezani, N. megamastoides et les actuels",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Nyctereutes tingi",
+   "fossile": true,
+   "famille": "Canidae",
+   "genre_deja": "N. donnezani, N. megamastoides et les actuels",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Osbornodon fricki",
+   "fossile": true,
+   "famille": "Canidae",
+   "genre_deja": "O. iamonensis",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Osbornodon renjiei",
+   "fossile": true,
+   "famille": "Canidae",
+   "genre_deja": "O. iamonensis",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Paraenhydrocyon wallovianus",
+   "fossile": true,
+   "famille": "Canidae",
+   "genre_deja": "P. josephi",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Paratomarctus euthos",
+   "fossile": true,
+   "famille": "Canidae",
+   "genre_deja": "P. temerarius",
+   "remarque": "Déjà dans la base avant le 17/12/2026",
+   "a_verifier": false
+  },
+  {
+   "nom": "Phlaocyon leucosteus",
+   "fossile": true,
+   "famille": "Canidae",
+   "genre_deja": "aucune",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Phlaocyon multicuspus",
+   "fossile": true,
+   "famille": "Canidae",
+   "genre_deja": "aucune",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Protepicyon raki",
+   "fossile": true,
+   "famille": "Canidae",
+   "genre_deja": "aucune",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Rhizocyon oregonensis",
+   "fossile": true,
+   "famille": "Canidae",
+   "genre_deja": "aucune",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Speothos pacivorus",
+   "fossile": true,
+   "famille": "Canidae",
+   "genre_deja": "S. venaticus (actuel)",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Tomarctus hippophaga",
+   "fossile": true,
+   "famille": "Canidae",
+   "genre_deja": "T. brevirostris",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Vulpes beihaiensis",
+   "fossile": true,
+   "famille": "Canidae",
+   "genre_deja": "V. alopecoides et les actuels",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Xenocyon falconeri",
+   "fossile": true,
+   "famille": "Canidae",
+   "genre_deja": "aucune",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Desmatophoca brachycephala",
+   "fossile": true,
+   "famille": "Desmatophocidae",
+   "genre_deja": "aucune",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Dinofelis barlowi",
+   "fossile": true,
+   "famille": "Felidae",
+   "genre_deja": "D. abeli, D. diastemata",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Dinofelis piveteaui",
+   "fossile": true,
+   "famille": "Felidae",
+   "genre_deja": "D. abeli, D. diastemata",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Metailurus major",
+   "fossile": true,
+   "famille": "Felidae",
+   "genre_deja": "aucune",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Metailurus parvulus",
+   "fossile": true,
+   "famille": "Felidae",
+   "genre_deja": "aucune",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Miracinonyx studeri",
+   "fossile": true,
+   "famille": "Felidae",
+   "genre_deja": "M. trumani",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Pristifelis attica",
+   "fossile": true,
+   "famille": "Felidae",
+   "genre_deja": "aucune",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Smilodon gracilis",
+   "fossile": true,
+   "famille": "Felidae",
+   "genre_deja": "S. californicus, S. fatalis, S. populator",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Atilax mesotes",
+   "fossile": true,
+   "famille": "Herpestidae",
+   "genre_deja": "A. paludinosus (actuel)",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Hyaenictitherium hyaenoides",
+   "fossile": true,
+   "famille": "Hyaenidae",
+   "genre_deja": "H. wongii",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Lycyaena choeretis",
+   "fossile": true,
+   "famille": "Hyaenidae",
+   "genre_deja": "L. lunensis",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Palinhyaena reperta",
+   "fossile": true,
+   "famille": "Hyaenidae",
+   "genre_deja": "aucune",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Conepatus mercedensis",
+   "fossile": true,
+   "famille": "Mephitidae",
+   "genre_deja": "les actuels",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Enhydrictis galictoides",
+   "fossile": true,
+   "famille": "Mustelidae",
+   "genre_deja": "E. ardea",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Leptarctus ancipidens",
+   "fossile": true,
+   "famille": "Mustelidae",
+   "genre_deja": "L. oregonensis, L. wortmani",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Leptarctus primus",
+   "fossile": true,
+   "famille": "Mustelidae",
+   "genre_deja": "L. oregonensis, L. wortmani",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Lutra aonychoides",
+   "fossile": true,
+   "famille": "Mustelidae",
+   "genre_deja": "L. palaeindica et les actuels",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Megalictis ferox",
+   "fossile": true,
+   "famille": "Mustelidae",
+   "genre_deja": "aucune",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Melodon majori",
+   "fossile": true,
+   "famille": "Mustelidae",
+   "genre_deja": "aucune",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Parataxidea maraghana",
+   "fossile": true,
+   "famille": "Mustelidae",
+   "genre_deja": "aucune",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Pliotaxidea garberi",
+   "fossile": true,
+   "famille": "Mustelidae",
+   "genre_deja": "aucune",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Sinictis dolicognathus",
+   "fossile": true,
+   "famille": "Mustelidae",
+   "genre_deja": "aucune",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Eusmilus adelos",
+   "fossile": true,
+   "famille": "Nimravidae",
+   "genre_deja": "E. bidentatus, E. sicarius",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Eusmilus cerebralis",
+   "fossile": true,
+   "famille": "Nimravidae",
+   "genre_deja": "E. bidentatus, E. sicarius",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Nimravus brachyops",
+   "fossile": true,
+   "famille": "Nimravidae",
+   "genre_deja": "N. intermedius",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Oriensmilus liupanensis",
+   "fossile": true,
+   "famille": "Nimravidae",
+   "genre_deja": "aucune",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Pogonodon platycopis",
+   "fossile": true,
+   "famille": "Nimravidae",
+   "genre_deja": "P. davisi",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Aivukus cedrosensis",
+   "fossile": true,
+   "famille": "Odobenidae",
+   "genre_deja": "aucune",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Imagotaria downsi",
+   "fossile": true,
+   "famille": "Odobenidae",
+   "genre_deja": "aucune",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Neotherium mirum",
+   "fossile": true,
+   "famille": "Odobenidae",
+   "genre_deja": "aucune",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Pontolis barroni",
+   "fossile": true,
+   "famille": "Odobenidae",
+   "genre_deja": "aucune",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Proneotherium repenningi",
+   "fossile": true,
+   "famille": "Odobenidae",
+   "genre_deja": "aucune",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Titanotaria orangensis",
+   "fossile": true,
+   "famille": "Odobenidae",
+   "genre_deja": "aucune",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Valenictus sheperdi",
+   "fossile": true,
+   "famille": "Odobenidae",
+   "genre_deja": "aucune",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Paleogale lagophagus",
+   "fossile": true,
+   "famille": "Paleogalidae",
+   "genre_deja": "aucune",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Dinocrocuta gigantea",
+   "fossile": true,
+   "famille": "Percrocutidae",
+   "genre_deja": "aucune",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Acrophoca longirostris",
+   "fossile": true,
+   "famille": "Phocidae",
+   "genre_deja": "aucune",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Hadrokirus martini",
+   "fossile": true,
+   "famille": "Phocidae",
+   "genre_deja": "aucune",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Homiphoca capensis",
+   "fossile": true,
+   "famille": "Phocidae",
+   "genre_deja": "aucune",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Leptophoca lenis",
+   "fossile": true,
+   "famille": "Phocidae",
+   "genre_deja": "aucune",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Pacificotaria hadromma",
+   "fossile": true,
+   "famille": "Pinnipedimorpha incertae sedis",
+   "genre_deja": "aucune",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Pteronarctos goedertae",
+   "fossile": true,
+   "famille": "Pinnipedimorpha incertae sedis",
+   "genre_deja": "aucune",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Pteronarctos piersoni",
+   "fossile": true,
+   "famille": "Pinnipedimorpha incertae sedis",
+   "genre_deja": "aucune",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Broiliana nobilis",
+   "fossile": true,
+   "famille": "Procyonidae",
+   "genre_deja": "aucune",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Stenogale julieni",
+   "fossile": true,
+   "famille": "Stenoplesictidae",
+   "genre_deja": "aucune",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Stenoplesictis minor",
+   "fossile": true,
+   "famille": "Stenoplesictidae",
+   "genre_deja": "S. cayluxi",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Eoarctos vorax",
+   "fossile": true,
+   "famille": "Subparictidae",
+   "genre_deja": "aucune",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Agriotherium africanum",
+   "fossile": true,
+   "famille": "Ursidae",
+   "genre_deja": "aucune",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Arctotherium angustidens",
+   "fossile": true,
+   "famille": "Ursidae",
+   "genre_deja": "A. bonariensis",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Arctotherium tarijense",
+   "fossile": true,
+   "famille": "Ursidae",
+   "genre_deja": "A. bonariensis",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Arctotherium vetustum",
+   "fossile": true,
+   "famille": "Ursidae",
+   "genre_deja": "A. bonariensis",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Indarctos zdanskyi",
+   "fossile": true,
+   "famille": "Ursidae",
+   "genre_deja": "I. atticus",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Phoberogale shareri",
+   "fossile": true,
+   "famille": "Ursidae",
+   "genre_deja": "P. minor",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Protarctos abstrusus",
+   "fossile": true,
+   "famille": "Ursidae",
+   "genre_deja": "aucune",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Genetta fieldiana",
+   "fossile": false,
+   "famille": "Viverridae",
+   "genre_deja": "les autres genettes",
+   "remarque": "Actuelle. Déjà dans la base avant le 17/12/2026",
+   "a_verifier": false
+  },
+  {
+   "nom": "Viverra bakerii",
+   "fossile": true,
+   "famille": "Viverridae",
+   "genre_deja": "les actuels",
+   "remarque": null,
+   "a_verifier": false
+  },
+  {
+   "nom": "Cynodictis lippincottianus",
+   "fossile": true,
+   "famille": "Amphicyonidae",
+   "genre_deja": "C. compressidens, C. lacustris",
+   "remarque": "À vérifier : ancien nom, probablement Hesperocyon gregarius (déjà dessiné)",
+   "a_verifier": true
+  },
+  {
+   "nom": "Allodesmus kelloggi",
+   "fossile": true,
+   "famille": "Desmatophocidae",
+   "genre_deja": "A. kernensis",
+   "remarque": "À vérifier : souvent mis en synonymie avec A. kernensis (déjà dessiné)",
+   "a_verifier": true
+  },
+  {
+   "nom": "Megantereon megantereon",
+   "fossile": true,
+   "famille": "Felidae",
+   "genre_deja": "M. cultridens, M. nihowanensis",
+   "remarque": "À vérifier : souvent mis en synonymie avec M. cultridens (déjà dessiné)",
+   "a_verifier": true
+  },
+  {
+   "nom": "Chasmaporthetes lunensis",
+   "fossile": true,
+   "famille": "Hyaenidae",
+   "genre_deja": "aucune",
+   "remarque": "À vérifier : correspond sans doute à ta silhouette « Lycyaena lunensis »",
+   "a_verifier": true
+  }
+ ]
+}
